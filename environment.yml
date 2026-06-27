@@ -1,0 +1,14 @@
+name: ddgflow
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - rdkit
+  - openbabel
+  - pandas
+  - numpy
+  - tqdm
+  - prody
+  - "setuptools<70"
+  - openjdk
