@@ -1,4 +1,3 @@
-
 .DS_Store
 .DS_Store?
 ._*
@@ -10,22 +9,22 @@ __pycache__/
 *$py.class
 *.so
 
+*.log
+orchestrator.log
 
+Input_files/
+Outputs/
 *.pdb
 *.fasc
 score.sc
 default.out
+
 *.csv
 !input.csv
 !input_binding.csv
 
-vina
 p2rank_2.5/
-
+vina
 
 .vscode/
 .idea/
-
-
-
-Input_files/
