@@ -12,8 +12,6 @@ __pycache__/
 *.log
 orchestrator.log
 
-Input_files/
-Outputs/
 *.pdb
 *.fasc
 score.sc
@@ -28,3 +26,9 @@ vina
 
 .vscode/
 .idea/
+
+Input_files/*
+!Input_files/.gitkeep
+Outputs/*
+!Outputs/.gitkeep
+
