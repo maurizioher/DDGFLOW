@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="assets/logo.png" width="250" alt="ΔΔGFLOW Logo">
+
   
   <h1>ΔΔGFLOW</h1>
   <p><strong>Physics-based ΔΔG prediction pipeline for protein engineering</strong></p>
