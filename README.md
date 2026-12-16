@@ -60,7 +60,7 @@ ddgflow/
 ### 1. Clone and create environment
 
 ```bash
-git clone https://github.com/<username>/ddgflow.git
+git clone https://github.com/maurizioher/ddgflow.git
 cd ddgflow
 
 conda env create -f environment.yml
